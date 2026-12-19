@@ -2,7 +2,8 @@
 
 Welcome to **Online Bill Checks**, a fast, free, and user-friendly platform to check and download duplicate utility bills across Pakistan. Whether you need to check your electricity, gas, internet, or water bill, our website provides instant access using your reference number or customer ID.
 
-🌐 **Live Website:** [https://onlinebillchecks.github.io](https://onlinebillchecks.github.io)
+🌐 **Live Website:** 
+[https://onlinebillchecks.github.io/onlinebillcheck/]
 
 ## Features
 - **Instant Bill Checking:** Check your latest monthly bills online within seconds.
